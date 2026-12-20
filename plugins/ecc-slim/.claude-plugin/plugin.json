@@ -1,0 +1,8 @@
+{
+  "name": "ecc-slim",
+  "displayName": "ECC Slim",
+  "version": "1.0.0",
+  "description": "Ban rut gon cua Everything Claude Code: chi giu skill/agent code + giao dien web + data + tai lieu can thiet (bo ~280 skill ngoai pham vi). Nhe hon nhieu.",
+  "author": { "name": "Affaan Mustafa (rut gon boi Tinh)" },
+  "license": "MIT"
+}

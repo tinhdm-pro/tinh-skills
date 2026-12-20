@@ -1,0 +1,11 @@
+{
+  "name": "agent-reach",
+  "displayName": "Agent Reach",
+  "version": "1.0.0",
+  "description": "Cho Claude Code đọc và tìm nội dung trên web, YouTube, Reddit, GitHub, X, Bilibili, Xiaohongshu… bằng CLI agent-reach, không tốn phí API.",
+  "author": {
+    "name": "HEV (Tính Dương Minh) — đóng gói; công cụ gốc: Panniantong/Agent-Reach (MIT)"
+  },
+  "license": "MIT",
+  "keywords": ["web", "scraping", "youtube", "reddit", "github", "cli"]
+}

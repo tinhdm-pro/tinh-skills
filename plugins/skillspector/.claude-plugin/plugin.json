@@ -1,0 +1,11 @@
+{
+  "name": "skillspector",
+  "displayName": "SkillSpector",
+  "version": "1.0.0",
+  "description": "Quét an toàn skill AI trước khi cài: 71 mẫu rủi ro trong 17 nhóm, chấm điểm 0-100, verdict APPROVE/CAUTION/REJECT. Công cụ của NVIDIA.",
+  "author": {
+    "name": "NVIDIA (công cụ) — đóng gói bởi HEV (Tính Dương Minh) — Apache-2.0"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["security", "skill", "scan", "prompt-injection", "supply-chain"]
+}

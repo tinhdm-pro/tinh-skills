@@ -1,0 +1,35 @@
+{
+  "name": "tinh-plugins",
+  "owner": {
+    "name": "Tinh Duong Minh"
+  },
+  "description": "Cho plugin Claude Code ca nhan (Tinh): ecc, ponytail, superpowers, agent-reach, skillspector, superdesign",
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers"
+    },
+    {
+      "name": "agent-reach",
+      "source": "./plugins/agent-reach"
+    },
+    {
+      "name": "skillspector",
+      "source": "./plugins/skillspector"
+    },
+    {
+      "name": "superdesign",
+      "source": "./plugins/superdesign"
+    },
+    {
+      "name": "tinh-skills",
+      "source": "./plugins/tinh-skills",
+      "description": "Bo 37 skill ca nhan (design/motion + frontend + code + video + 3D)"
+    },
+    {
+      "name": "ecc-slim",
+      "source": "./plugins/ecc-slim",
+      "description": "ECC rut gon: code + giao dien + data + tai lieu"
+    }
+  ]
+}
