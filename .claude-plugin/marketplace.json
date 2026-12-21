@@ -3,7 +3,7 @@
   "owner": {
     "name": "Tinh Duong Minh"
   },
-  "description": "Cho plugin Claude Code ca nhan (Tinh): ecc, ponytail, superpowers, agent-reach, skillspector, superdesign",
+  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill",
   "plugins": [
     {
       "name": "superpowers",
@@ -30,6 +30,16 @@
       "name": "ecc-slim",
       "source": "./plugins/ecc-slim",
       "description": "ECC rut gon: code + giao dien + data + tai lieu"
+    },
+    {
+      "name": "caveman",
+      "source": "./plugins/caveman",
+      "description": "JuliusBrussee/caveman - ultra-compressed mode: giam token, proxy local"
+    },
+    {
+      "name": "taste-skill",
+      "source": "./plugins/taste-skill",
+      "description": "Leonxlnx/taste-skill (ban 2.6) - gu thiet ke web + browser check"
     }
   ]
 }

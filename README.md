@@ -34,6 +34,8 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 | agent-reach | Panniantong/Agent-Reach | Đọc web/YouTube/Reddit… **cần cài CLI `uv tool install agent-reach`** |
 | skillspector | NVIDIA (Apache-2.0) | Quét an toàn skill; **cần `uv tool install --python 3.13 skillspector`** |
 | superdesign | superdesigndev/superdesign-skill (MIT) | Thiết kế trên canvas; **cần Node + tài khoản superdesign.dev** |
+| caveman | JuliusBrussee/caveman (Apache-2.0) | Nén token / trả lời gọn; có proxy local; **cần `node`** |
+| taste-skill | Leonxlnx/taste-skill (MIT) | Gu thiết kế web + tự kiểm bằng browser (bản 2.6); **cần Node 22+ & Chrome/Edge** |
 
 ## Cách cài
 
