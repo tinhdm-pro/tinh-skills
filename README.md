@@ -7,11 +7,14 @@ Nguồn: gom từ máy Mac, VPS, và các repo mã nguồn mở (MIT/Apache-2.0/
 ## Cấu trúc
 
 ```
-skills/       37 skill lẻ  → chép vào ~/.claude/skills/
-plugins/      chợ plugin "tinh-plugins" → cài bằng claude plugin install
+.claude-plugin/   marketplace.json — chợ "tinh-plugins"
+plugins/          từng plugin; chợ đọc thư mục này để cài
+  tinh-skills/    bộ skill cá nhân: skills/<tên>/SKILL.md + commands/<tên>.md
 ```
 
-## A. Skill lẻ (`skills/`)
+Toàn bộ skill cá nhân nằm **trong plugin `tinh-skills`** (gốc kho không còn thư mục `skills/`) — cài plugin là có đủ, không phải chép tay vào `~/.claude/skills/`.
+
+## A. Skill cá nhân (trong plugin `tinh-skills`)
 
 **Thiết kế & chuyển động (bộ Emil Kowalski + Taste Skill):**
 animate · animate-expo · animation-performance · animation-vocabulary · apple-design · ask-emil · ask-sonner · break-ui · choreograph · design-taste-frontend · emil-design-eng · find-animation-opportunities · gestures · impeccable · improve-animations · learn-taste · mobile-native · pick-ui-library · prototype · remove-animations · review-animations · write-swift
@@ -24,7 +27,7 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 
 **3D:** blueprint
 
-**Vận hành / phát hành:** gop-va-day-vps (gộp PR vào `main` và đưa bản mới lên VPS cho mọi repo; cài tự phát hành cho repo chưa có)
+**Vận hành / phát hành:** gop-va-day-vps (gộp PR vào `main` và đưa bản mới lên VPS cho mọi repo; cài tự phát hành cho repo chưa có) — kèm lệnh `/phat-hanh`
 
 ## B. Plugin (`plugins/`) — chợ `tinh-plugins`
 
@@ -41,20 +44,20 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 
 ## Cách cài
 
-**1. Skill lẻ vào máy:**
 ```bash
-cp -r skills/. ~/.claude/skills/
+claude plugin marketplace add tinhdm-pro/tinh-skills      # một lần cho mỗi máy
+claude plugin install tinh-skills@tinh-plugins            # bộ skill cá nhân
+claude plugin install superpowers@tinh-plugins            # ... các plugin khác như bảng trên
 ```
 
-**2. Plugin:**
-```bash
-claude plugin marketplace add <đường-dẫn-thư-mục-chứa-README-này>
-claude plugin install ecc@tinh-plugins
-claude plugin install ponytail@tinh-plugins
-# ... (danh sách như bảng trên)
-```
+Hoặc trong Claude Code: `/plugin marketplace add tinhdm-pro/tinh-skills` → `/plugin install <tên>@tinh-plugins`.
 
-Hoặc trong Claude Code: `/plugin marketplace add <thư mục này>` → `/plugin install <tên>@tinh-plugins`.
+## Dùng trong dự án
+
+Sau khi cài, mở Claude Code ở **repo bất kỳ** (kể cả repo mới): gõ *"gộp"* / *"phát hành"* / *"đẩy lên VPS"*, hoặc lệnh **`/phat-hanh`** → skill `gop-va-day-vps` chạy đúng quy trình: nhánh riêng → PR → gộp squash đúng commit đã kiểm → chờ VPS tự kéo `main` → đọc nhật ký tìm đúng commit → kiểm sức khoẻ rồi mở đúng chức năng. Repo **chưa** có tự phát hành thì skill dừng lại, báo anh và hướng dẫn cài (phần B của skill).
+
+**Máy khác:** thêm chợ rồi cài như trên — máy đó cần đăng nhập GitHub (gh) nếu kho để private.
+**Phiên đám mây (claude.ai):** không thấy `~/.claude/skills` của máy anh; muốn phiên đám mây có skill thì chép skill vào `.claude/skills/` **của chính repo dự án**.
 
 ## Giấy phép
 Mỗi skill/plugin giữ giấy phép gốc của tác giả (MIT, Apache-2.0, CC0…). Xem LICENSE trong từng thư mục.

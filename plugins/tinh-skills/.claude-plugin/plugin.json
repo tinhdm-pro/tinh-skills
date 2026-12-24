@@ -1,7 +1,7 @@
 {
   "name": "tinh-skills",
   "displayName": "Tinh Skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Bo 37 skill ca nhan (design/motion, frontend, code, video, 3D, van hanh): Emil Kowalski + Taste Skill, frontend-design, refactoring-ui, audit-ai-design-slop, modern-web-guidance, design-md, napkin, graphify, open-code-review, reverse-engineer-anything, find-skills, claude-code-templates, hyperframes, blueprint, gop-va-day-vps...",
   "author": { "name": "Tinh Duong Minh" },
   "license": "MIT"
