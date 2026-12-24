@@ -24,6 +24,8 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 
 **3D:** blueprint
 
+**Vận hành / phát hành:** gop-va-day-vps (gộp PR vào `main` và đưa bản mới lên VPS cho mọi repo; cài tự phát hành cho repo chưa có)
+
 ## B. Plugin (`plugins/`) — chợ `tinh-plugins`
 
 | Plugin | Nguồn | Ghi chú |
