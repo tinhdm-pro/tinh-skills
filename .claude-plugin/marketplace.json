@@ -3,7 +3,7 @@
   "owner": {
     "name": "Tinh Duong Minh"
   },
-  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill",
+  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill, explainer-video",
   "plugins": [
     {
       "name": "superpowers",
@@ -40,6 +40,11 @@
       "name": "taste-skill",
       "source": "./plugins/taste-skill",
       "description": "Leonxlnx/taste-skill (ban 2.6) - gu thiet ke web + browser check"
+    },
+    {
+      "name": "explainer-video",
+      "source": "./plugins/explainer-video",
+      "description": "Dung video giai thich 1080p bang code (Three.js/Canvas), 132 kieu theo phong cach Vox, Kurzgesagt, 3Blue1Brown... kem giong doc, phu de, tieng dong, QA tu dong"
     }
   ]
 }

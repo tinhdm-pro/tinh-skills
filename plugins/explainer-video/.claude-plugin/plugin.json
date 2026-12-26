@@ -1,0 +1,23 @@
+{
+  "name": "explainer-video",
+  "displayName": "Explainer Video Studio",
+  "version": "4.0.0",
+  "description": "Dung video giai thich 1080p 16:9 / 9:16 bang CODE (Three.js + Canvas), 0d phi API: 132 kieu dung theo phong cach Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris... kem giong doc neural, phu de, tieng dong, -14 LUFS va cong kiem QA tu dong.",
+  "author": {
+    "name": "Crazy Mei (@CrazyKaomei) — dong goi lai boi HEV (Tinh Duong Minh)",
+    "url": "https://github.com/kaomei"
+  },
+  "license": "MIT",
+  "homepage": "https://doorlessai.github.io/explainer-video/",
+  "repository": "https://github.com/doorlessai/explainer-video.git",
+  "keywords": [
+    "video",
+    "motion-graphics",
+    "threejs",
+    "canvas",
+    "youtube",
+    "reels",
+    "faceless",
+    "tts"
+  ]
+}

@@ -41,6 +41,7 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 | superdesign | superdesigndev/superdesign-skill (MIT) | Thiết kế trên canvas; **cần Node + tài khoản superdesign.dev** |
 | caveman | JuliusBrussee/caveman (Apache-2.0) | Nén token / trả lời gọn; có proxy local; **cần `node`** |
 | taste-skill | Leonxlnx/taste-skill (MIT) | Gu thiết kế web + tự kiểm bằng browser (bản 2.6); **cần Node 22+ & Chrome/Edge** |
+| explainer-video | doorlessai/explainer-video (MIT) | Dựng video giải thích 1080p **bằng code** (132 khuôn theo phong cách Vox, Kurzgesagt, 3Blue1Brown…), giọng đọc + phụ đề + tiếng động, **0đ phí API**; **cần Node 18+, Chrome/Chromium, ffmpeg, Python+edge-tts** — lần đầu dùng tự tải engine (~460 MB) về `$HOME/.cache/doorlessai/` |
 
 ## Cách cài
 
