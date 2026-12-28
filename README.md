@@ -23,6 +23,8 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 
 **Lập trình / code:** claude-code-templates · find-skills · graphify · reverse-engineer-anything · open-code-review · open-code-review-delegate · napkin
 
+**Trình duyệt / kiểm thử web:** agent-browser (điều khiển Chrome/Firefox cho agent — snapshot cây accessibility + ref `@eN`; **cần CLI `npm i -g agent-browser`**, nội dung chi tiết lấy từ `agent-browser skills get core`)
+
 **Video:** hyperframes · hyperframes-cli
 
 **3D:** blueprint
