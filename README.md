@@ -27,6 +27,8 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 
 **Video:** hyperframes · hyperframes-cli
 
+**Giọng đọc tiếng Việt (chạy local, 0đ):** vieneu-tts — VieNeu-TTS-Rust 48 kHz, 33 giọng 3 miền, nhân bản giọng 3–5s, API chuẩn OpenAI; đang chạy sẵn ở container `vieneu-tts` trên VPS (`http://vieneu-tts:8080`)
+
 **3D:** blueprint
 
 **Vận hành / phát hành:** gop-va-day-vps (gộp PR vào `main` và đưa bản mới lên VPS cho mọi repo; cài tự phát hành cho repo chưa có) — kèm lệnh `/phat-hanh`

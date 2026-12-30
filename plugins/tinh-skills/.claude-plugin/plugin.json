@@ -1,8 +1,8 @@
 {
   "name": "tinh-skills",
   "displayName": "Tinh Skills",
-  "version": "1.3.0",
-  "description": "Bo 38 skill ca nhan (design/motion, frontend, code, video, 3D, browser, van hanh): Emil Kowalski + Taste Skill, frontend-design, refactoring-ui, audit-ai-design-slop, modern-web-guidance, design-md, napkin, graphify, open-code-review, reverse-engineer-anything, find-skills, claude-code-templates, hyperframes, blueprint, agent-browser, gop-va-day-vps...",
+  "version": "1.3.1",
+  "description": "Bo 39 skill ca nhan (design/motion, frontend, code, video, giong doc tieng Viet, 3D, browser, van hanh): Emil Kowalski + Taste Skill, frontend-design, refactoring-ui, audit-ai-design-slop, modern-web-guidance, design-md, napkin, graphify, open-code-review, reverse-engineer-anything, find-skills, claude-code-templates, hyperframes, vieneu-tts, blueprint, agent-browser, gop-va-day-vps...",
   "author": { "name": "Tinh Duong Minh" },
   "license": "MIT"
 }
