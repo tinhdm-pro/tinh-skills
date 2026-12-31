@@ -47,6 +47,7 @@ animate · animate-expo · animation-performance · animation-vocabulary · appl
 | taste-skill | Leonxlnx/taste-skill (MIT) | Gu thiết kế web + tự kiểm bằng browser (bản 2.6); **cần Node 22+ & Chrome/Edge** |
 | explainer-video | doorlessai/explainer-video (MIT) | Dựng video giải thích 1080p **bằng code** (132 khuôn theo phong cách Vox, Kurzgesagt, 3Blue1Brown…), giọng đọc + phụ đề + tiếng động, **0đ phí API**; **cần Node 18+, Chrome/Chromium, ffmpeg, Python+edge-tts** — lần đầu dùng tự tải engine (~460 MB) về `$HOME/.cache/doorlessai/` |
 | watch | bradautomates/claude-video (MIT) | Lệnh `/watch`: cho Claude **xem video** — tải URL/file, trích khung hình có mốc thời gian + bản chép lời rồi đọc từng khung. **Cần Python 3.10+, ffmpeg, yt-dlp**; tuỳ chọn WhisperX (local) / khoá Groq–OpenAI (chép lời) / khoá Gemini (engine nhanh, video gửi lên Google). Bản vendor v0.3.2 |
+| youtube-agent | pedrambuilds/youtube-agent-skill (MIT) | Bộ **12 skill chạy kênh YouTube**: kịch bản (đọc ghi chú giữ chân trước), **10 tiêu đề** từ 30 công thức, **3 thumbnail** để test, **5 Shorts** từ 1 video dài, trả lời bình luận, mô tả + chương + tags, báo cáo tuần, lên lịch, bỏ dấu vết AI — và **trick Studio tìm đúng giây người xem dừng xem**. Cần **Claude Pro** (tab Code) + **Claude in Chrome** cho phần đọc Studio; **ffmpeg** cho cắt Shorts & thumbnail. Bản vendor v1.0.0 |
 
 ## Cách cài
 

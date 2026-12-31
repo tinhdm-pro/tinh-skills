@@ -3,7 +3,7 @@
   "owner": {
     "name": "Tinh Duong Minh"
   },
-  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill, explainer-video, watch",
+  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill, explainer-video, watch, youtube-agent",
   "plugins": [
     {
       "name": "superpowers",
@@ -50,6 +50,11 @@
       "name": "watch",
       "source": "./plugins/watch",
       "description": "bradautomates/claude-video (MIT) - /watch cho Claude xem video: yt-dlp + ffmpeg trich khung hinh + chep loi; can Python 3.10+, ffmpeg, yt-dlp"
+    },
+    {
+      "name": "youtube-agent",
+      "source": "./plugins/youtube-agent",
+      "description": "pedrambuilds/youtube-agent-skill (MIT) - 12 skill chay kenh YouTube: kich ban, 10 tieu de (30 cong thuc), 3 thumbnail, 5 Shorts, tra loi binh luan, mo ta + chuong, trick Studio tim giay nguoi xem dung xem"
     }
   ]
 }
