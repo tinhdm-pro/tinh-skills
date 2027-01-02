@@ -3,7 +3,7 @@
   "owner": {
     "name": "Tinh Duong Minh"
   },
-  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill, explainer-video, watch, youtube-agent",
+  "description": "Cho plugin Claude Code ca nhan (Tinh): superpowers, agent-reach, skillspector, superdesign, tinh-skills, ecc-slim, caveman, taste-skill, explainer-video, watch, youtube-agent, config-guard",
   "plugins": [
     {
       "name": "superpowers",
@@ -55,6 +55,11 @@
       "name": "youtube-agent",
       "source": "./plugins/youtube-agent",
       "description": "pedrambuilds/youtube-agent-skill (MIT) - 12 skill chay kenh YouTube: kich ban, 10 tieu de (30 cong thuc), 3 thumbnail, 5 Shorts, tra loi binh luan, mo ta + chuong, trick Studio tim giay nguoi xem dung xem"
+    },
+    {
+      "name": "config-guard",
+      "source": "./plugins/config-guard",
+      "description": "Hook PreToolUse chan sua tep cau hinh lint/format DA TON TAI (eslint, prettier, biome, ruff, stylelint, markdownlint, tep ignore) - buoc sua MA cho dung thay vi noi cau hinh cho qua. Y tuong tu ECC (MIT), viet lai doc lap. Chi can Node."
     }
   ]
 }

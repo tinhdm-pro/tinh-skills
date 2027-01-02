@@ -1,0 +1,18 @@
+{
+  "name": "config-guard",
+  "displayName": "Config Guard — chặn hạ chuẩn kiểm tra",
+  "version": "1.0.0",
+  "description": "Hook PreToolUse chặn sửa tệp cấu hình lint/format ĐÃ TỒN TẠI (eslint, prettier, biome, ruff, stylelint, markdownlint, các tệp ignore). Buộc sửa MÃ cho đúng thay vì nới cấu hình cho qua. Tạo mới vẫn cho phép.",
+  "author": {
+    "name": "Tinh Duong Minh"
+  },
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "guardrails",
+    "lint",
+    "eslint",
+    "prettier",
+    "quality"
+  ]
+}
